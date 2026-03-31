@@ -1,0 +1,21 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/server.ts"
+  },
+  "dependencies": {
+    "@types/multer": "^2.0.0",
+    "cloudinary": "^2.8.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "multer": "^2.1.1",
+    "openai": "^6.27.0",
+    "pg": "^8.16.3",
+    "tsx": "^4.21.0",
+    "zod": "^4.3.6"
+  },
+  "packageManager": "pnpm@10.0.0"
+}
