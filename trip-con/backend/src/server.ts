@@ -1303,7 +1303,7 @@ const persistSessionState = async (
         context = $2::jsonb,
         last_intent = $3,
         title = case
-          when (title is null or btrim(title) = '') and $4 is not null then $4
+          when (title is null or btrim(title) = '') and $4::text is not null then $4::text
           else title
         end,
         updated_at = now()

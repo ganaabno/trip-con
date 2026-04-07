@@ -60,7 +60,7 @@ export const PublicFooter = () => {
               {/* Compass icon */}
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
                 <circle
-                  cx="12"
+                  cx="12" 
                   cy="12"
                   r="10"
                   stroke="#D4A855"

@@ -1,0 +1,37 @@
+@startuml
+left to right direction
+skinparam actorStyle awesome
+skinparam nodesep 40
+skinparam ranksep 40
+
+actor Admin
+
+rectangle "TripCon System" {
+
+  usecase "Login" as UC_Login
+  usecase "Access Dashboard" as UC_Dashboard
+
+  usecase "Manage Tours" as UC_ManageTours
+  usecase "Create Tour" as UC_Create
+  usecase "Edit Tour" as UC_Edit
+  usecase "Delete Tour" as UC_Delete
+  usecase "Upload Tour Images" as UC_Upload
+
+  usecase "Manage Users" as UC_Users
+  usecase "View Reports" as UC_Reports
+  usecase "Moderate Content" as UC_Moderate
+}
+
+Admin --> UC_Login
+Admin --> UC_Dashboard
+Admin --> UC_ManageTours
+Admin --> UC_Users
+Admin --> UC_Reports
+Admin --> UC_Moderate
+
+UC_ManageTours .> UC_Create : <<include>>
+UC_ManageTours .> UC_Edit : <<include>>
+UC_ManageTours .> UC_Delete : <<include>>
+UC_ManageTours .> UC_Upload : <<include>>
+
+@enduml
